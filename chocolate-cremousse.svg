@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="100%" height="100%" fill="#fffaf8"/>
+  <g transform="translate(30,28)">
+    <ellipse cx="70" cy="70" rx="48" ry="26" fill="#3e2723"/>
+    <ellipse cx="70" cy="62" rx="34" ry="14" fill="#5d3529"/>
+    <circle cx="70" cy="48" r="6" fill="#f3d3c0"/>
+  </g>
+  <text x="100" y="180" font-size="14" text-anchor="middle" fill="#6b3628">Chocolate Cremousse</text>
+</svg>

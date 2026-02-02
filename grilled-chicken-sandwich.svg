@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="100%" height="100%" fill="#fffaf6"/>
+  <g transform="translate(24,36)">
+    <ellipse cx="70" cy="40" rx="58" ry="26" fill="#f7d6b1" stroke="#e0a86f" stroke-width="2"/>
+    <rect x="18" y="44" width="104" height="28" rx="6" fill="#f6a97a"/>
+    <rect x="28" y="52" width="84" height="10" rx="3" fill="#c96f3f"/>
+  </g>
+  <text x="100" y="180" font-size="14" text-anchor="middle" fill="#b85a2a">Grilled Chicken Sandwich</text>
+</svg>

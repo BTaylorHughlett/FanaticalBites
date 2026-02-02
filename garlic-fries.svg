@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="100%" height="100%" fill="#fff4e6"/>
+  <g transform="translate(20,30)">
+    <rect x="20" y="30" width="110" height="70" rx="10" fill="#f2c46c" stroke="#d99a2a" stroke-width="3"/>
+    <g fill="#fff" opacity="0.9">
+      <rect x="32" y="36" width="14" height="30" rx="3"/>
+      <rect x="52" y="36" width="14" height="30" rx="3"/>
+      <rect x="72" y="36" width="14" height="30" rx="3"/>
+      <rect x="92" y="36" width="14" height="30" rx="3"/>
+    </g>
+  </g>
+  <text x="100" y="180" font-size="14" text-anchor="middle" fill="#c96400">Garlic Fries</text>
+</svg>
